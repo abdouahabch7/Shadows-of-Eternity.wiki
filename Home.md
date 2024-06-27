@@ -28,7 +28,7 @@ Welcome to the official wiki for the Enderite mod! Explore the depths of ancient
 ## Installation
 To install the Enderite mod, follow these steps:
 1. Download and install Minecraft Forge.
-2. Download the mod jar file from [Link to Mod Download].
+2. Download the mod jar file from [Modrinth](https://modrinth.com/project/shadows-of-eternity).
 3. Place the downloaded jar file into the `mods` folder of your Minecraft directory.
 4. Launch Minecraft with Forge installed and enjoy the new adventures!
 
